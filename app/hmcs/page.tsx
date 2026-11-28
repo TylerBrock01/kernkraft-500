@@ -20,7 +20,7 @@ export default async function HmcsLandingPage() {
             <HmcsHeroSection isOpen={isOpen} location="Campus" />
             {/* Features - Propuesta de Valor */}
             <HowHmcsItWorks/>
-            <FeaturedProducts products={products} />
+            {/*<FeaturedProducts products={products} />*/}
         </div>
     );
 }
