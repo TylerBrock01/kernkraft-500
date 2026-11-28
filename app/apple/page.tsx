@@ -1,24 +1,38 @@
 import type { Metadata } from "next";
+import PageBanner from "@/app/apple/_components/PageBanner";
 
 export const metadata: Metadata = {
     title: "Inicio",
 };
 
+const BANNER_INICIO = `data:image/svg+xml;utf8,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#09090b"/>
+        <stop offset="50%" stop-color="#1e293b"/>
+        <stop offset="100%" stop-color="#0071e3"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="400" fill="url(#g1)"/>
+    <circle cx="600" cy="200" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="24"/>
+    <circle cx="600" cy="200" r="105" fill="none" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="6"/>
+  </svg>`
+)}`;
+
 export default function AppleInicioPage() {
     return (
         <div>
-            {/* Banner principal */}
-            <section className="w-full bg-gradient-to-b from-[#1d1d1f] to-[#2c2c2e] text-white py-24 px-6 text-center">
-                <div className="max-w-4xl mx-auto">
-                    <h1 className="text-5xl sm:text-6xl font-bold tracking-tight">
-                        Apple Inc.
-                    </h1>
-                </div>
-            </section>
+            {/* Banner con imagen */}
+            <PageBanner
+                titulo="Apple Inc."
+                subtitulo="Proyecto Académico"
+                imagenSrc={BANNER_INICIO}
+            />
 
-            {/* Bloque de contenido: Imagen y texto */}
-            <div className="max-w-5xl mx-auto w-full py-16 px-6">
-                <section className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            {/* Sección 1: Fondo blanco (Estilo claro) */}
+            <section className="w-full bg-white py-16 px-6">
+                <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
                     <div className="w-full rounded-2xl overflow-hidden shadow-md border border-gray-200 bg-[#f5f5f7] flex items-center justify-center p-10">
                         <img
                             src={`data:image/svg+xml;utf8,${encodeURIComponent(
@@ -50,13 +64,42 @@ export default function AppleInicioPage() {
                         <p className="text-base text-gray-700 leading-relaxed text-left">
                             A lo largo de las décadas, la compañía revolucionó la industria de la
                             electrónica de consumo y el software con productos emblemáticos como
-                            Macintosh, iPod, iPhone, iPad y Apple Watch, consolidándose como un
-                            referente mundial en diseño minimalista, innovación e integración de
-                            ecosistemas digitales.
+                            Macintosh, iPod, iPhone, iPad y Apple Watch.
                         </p>
                     </div>
-                </section>
-            </div>
+                </div>
+            </section>
+
+            {/* Sección 2: Color personalizado (Gris Apple #f5f5f7) + Vínculos oficiales */}
+            <section className="w-full bg-[#f5f5f7] border-t border-gray-200 py-12 px-6">
+                <div className="max-w-5xl mx-auto text-center">
+                    <h3 className="text-xl font-semibold text-[#1d1d1f] mb-2">
+                        Explora los canales oficiales
+                    </h3>
+                    <p className="text-sm text-gray-600 max-w-2xl mx-auto mb-6">
+                        Para conocer las novedades corporativas, lanzamientos actuales y la
+                        estructura directiva de la compañía, consulta el{" "}
+                        <a
+                            href="https://www.apple.com/mx/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-[#0071e3] font-medium underline hover:text-[#005bb5]"
+                        >
+                            portal oficial de Apple México
+                        </a>{" "}
+                        o revisa su sección de{" "}
+                        <a
+                            href="https://www.apple.com/leadership/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-[#0071e3] font-medium underline hover:text-[#005bb5]"
+                        >
+                            liderazgo ejecutivo
+                        </a>
+                        .
+                    </p>
+                </div>
+            </section>
         </div>
     );
 }
