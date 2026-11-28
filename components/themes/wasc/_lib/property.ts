@@ -1,4 +1,4 @@
-import {FALLBACK_IMAGE, getPropertyMeta} from "@/app/wasc/properties/_utils/property";
+import {FALLBACK_IMAGE, getPropertyMeta} from "@/components/themes/wasc/properties/_utils/property";
 
 export interface PropertyMetadata {
     propertyTypes?: string;

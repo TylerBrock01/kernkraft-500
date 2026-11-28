@@ -1,6 +1,6 @@
-import type { Property } from "@/app/wasc/_lib/property";
+import type { Property } from "@/components/themes/wasc/_lib/property";
 import type { PropertyTypeFilter } from "../constants";
-import {getPropertyMeta} from "@/app/wasc/properties/_utils/property";
+import {getPropertyMeta} from "@/components/themes/wasc/properties/_utils/property";
 
 export function filterProperties(
     properties: Property[],

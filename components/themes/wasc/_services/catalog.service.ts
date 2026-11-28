@@ -2,7 +2,7 @@ import { cache } from "react";
 import { isAxiosError } from "axios";
 import { api } from "@/app/lib/axios/axios";
 import { BUSINESS_SLUG } from "../_lib/config";
-import {Property} from "@/app/wasc/_lib/property";
+import {Property} from "@/components/themes/wasc/_lib/property";
 
 export interface CatalogResult {
     store: Record<string, unknown> | null;

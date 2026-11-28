@@ -1,5 +1,5 @@
-import {PropertyCard} from "@/app/wasc/properties/_components/PropertyCard";
-import {Property} from "@/app/wasc/_lib/property";
+import {PropertyCard} from "@/components/themes/wasc/properties/_components/PropertyCard";
+import {Property} from "@/components/themes/wasc/_lib/property";
 
 export function PropertiesGrid({ properties }: { properties: Property[] }) {
     return (

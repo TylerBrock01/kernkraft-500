@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import {CatalogResult, getCatalog} from "@/app/wasc/_services/catalog.service";
+import {CatalogResult, getCatalog} from "@/components/themes/wasc/_services/catalog.service";
 // test
 export function useCatalog(slug: string) {
     const [data, setData] = useState<CatalogResult>({ store: null, properties: [] });

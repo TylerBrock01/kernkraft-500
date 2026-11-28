@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 // import { propertiesData } from "@/app/wasc/data/properties";
-import {whatssapWasc} from "@/app/wasc/data/url";
-import WascHeroSection from "@/app/wasc/_components/wascHeroSection";
+import {whatssapWasc} from "@/components/themes/wasc/data/url";
+import WascHeroSection from "@/components/themes/wasc/_components/wascHeroSection";
 
 export default function WascLandingPage() {
 

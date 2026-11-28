@@ -1,4 +1,4 @@
-import { PROPERTY_TYPES, type PropertyTypeFilter as FilterType } from "@/app/wasc/properties/constants";
+import { PROPERTY_TYPES, type PropertyTypeFilter as FilterType } from "@/components/themes/wasc/properties/constants";
 
 interface Props {
     selected: FilterType;

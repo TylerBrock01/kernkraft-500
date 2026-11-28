@@ -4,12 +4,12 @@ import { useMemo, useState } from "react";
 import { BUSINESS_SLUG, type PropertyTypeFilter as FilterType } from "./constants";
 import { useCatalog } from "./_hooks/useCatalog";
 import { filterProperties } from "./_utils/filterProperties";
-import {PropertiesHeader} from "@/app/wasc/properties/_components/PropertiesHeader";
-import {PropertyTypeFilter} from "@/app/wasc/properties/_components/PropertyTypeFilter";
-import {PropertiesSkeleton} from "@/app/wasc/properties/_components/PropertiesSkeleton";
-import {PropertiesError} from "@/app/wasc/properties/_components/PropertiesError";
-import {PropertiesGrid} from "@/app/wasc/properties/_components/PropertiesGrid";
-import {PropertiesEmpty} from "@/app/wasc/properties/_components/PropertiesEmpty";
+import {PropertiesHeader} from "@/components/themes/wasc/properties/_components/PropertiesHeader";
+import {PropertyTypeFilter} from "@/components/themes/wasc/properties/_components/PropertyTypeFilter";
+import {PropertiesSkeleton} from "@/components/themes/wasc/properties/_components/PropertiesSkeleton";
+import {PropertiesError} from "@/components/themes/wasc/properties/_components/PropertiesError";
+import {PropertiesGrid} from "@/components/themes/wasc/properties/_components/PropertiesGrid";
+import {PropertiesEmpty} from "@/components/themes/wasc/properties/_components/PropertiesEmpty";
 
 export default function PropertiesPage() {
     const [selectedType, setSelectedType] = useState<FilterType>("Todos");

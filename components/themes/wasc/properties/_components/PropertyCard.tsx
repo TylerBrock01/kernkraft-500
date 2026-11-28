@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Property } from "../../_lib/property";
 import { PropertyCardFeatures } from "./PropertyCardFeatures";
-import {formatPrice, getMainImage, getPropertyMeta} from "@/app/wasc/properties/_utils/property";
+import {formatPrice, getMainImage, getPropertyMeta} from "@/components/themes/wasc/properties/_utils/property";
 
 export function PropertyCard({ property }: { property: Property }) {
     const meta = getPropertyMeta(property);
@@ -45,7 +45,7 @@ export function PropertyCard({ property }: { property: Property }) {
                 <PropertyCardFeatures meta={meta} />
 
                 <Link
-                    href={`/wasc/properties/${property.id}`}
+                    href={`/components/themes/wasc/properties/${property.id}`}
                     className="mt-auto block w-full text-center bg-gray-900 hover:bg-red-600 text-white font-bold py-3.5 rounded-2xl transition-all shadow-sm shadow-gray-900/10 active:scale-[0.99]"
                 >
                     Ver Detalle

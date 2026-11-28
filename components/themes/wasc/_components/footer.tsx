@@ -1,5 +1,5 @@
 import Link from "next/link";
-import {emailWasc, facebookWasc, instagramWasc, locationWasc, logoWasc0, whatssapWasc} from "@/app/wasc/data/url";
+import {emailWasc, facebookWasc, instagramWasc, locationWasc, logoWasc0, whatssapWasc} from "@/components/themes/wasc/data/url";
 
 export default function WascFooter() {
     const currentYear = new Date().getFullYear();
@@ -11,7 +11,7 @@ export default function WascFooter() {
 
                     {/* Columna 1: Branding y Propósito (Ocupa 2 columnas en desktop) */}
                     <div className="lg:col-span-2 space-y-4">
-                        <Link href="/wasc/properties" className="inline-block">
+                        <Link href="/components/themes/wasc/properties" className="inline-block">
                             <img
                                 src={logoWasc0}
                                 alt="WASC Inmobiliaria Logo"
@@ -36,7 +36,7 @@ export default function WascFooter() {
                         <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">Navegación</h3>
                         <ul className="space-y-2.5 text-sm">
                             <li>
-                                <Link href="/wasc/properties" className="hover:text-blue-400 transition-colors">
+                                <Link href="/components/themes/wasc/properties" className="hover:text-blue-400 transition-colors">
                                     Catálogo de Inmuebles
                                 </Link>
                             </li>
@@ -63,22 +63,22 @@ export default function WascFooter() {
                         <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">Propiedades</h3>
                         <ul className="space-y-2.5 text-sm">
                             <li>
-                                <Link href="/wasc/properties" className="hover:text-blue-400 transition-colors">
+                                <Link href="/components/themes/wasc/properties" className="hover:text-blue-400 transition-colors">
                                     Casas Residenciales
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/wasc/properties" className="hover:text-blue-400 transition-colors">
+                                <Link href="/components/themes/wasc/properties" className="hover:text-blue-400 transition-colors">
                                     Departamentos
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/wasc/properties" className="hover:text-blue-400 transition-colors">
+                                <Link href="/components/themes/wasc/properties" className="hover:text-blue-400 transition-colors">
                                     Terrenos y Lotes
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/wasc/properties" className="hover:text-blue-400 transition-colors">
+                                <Link href="/components/themes/wasc/properties" className="hover:text-blue-400 transition-colors">
                                     Oficinas Comerciales
                                 </Link>
                             </li>

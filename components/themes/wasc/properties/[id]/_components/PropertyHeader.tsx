@@ -1,5 +1,5 @@
-import {Property} from "@/app/wasc/_lib/property";
-import {formatPrice, getPropertyMeta} from "@/app/wasc/properties/_utils/property";
+import {Property} from "@/components/themes/wasc/_lib/property";
+import {formatPrice, getPropertyMeta} from "@/components/themes/wasc/properties/_utils/property";
 
 
 export function PropertyHeader({ property }: { property: Property }) {

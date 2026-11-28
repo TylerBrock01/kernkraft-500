@@ -1,8 +1,8 @@
-import { whatssapWasc } from "@/app/wasc/data/url";
+import { whatssapWasc } from "@/components/themes/wasc/data/url";
 import { SITE_URL } from "./config";
 import { routes } from "./routes";
-import {formatPrice, getPropertyMeta} from "@/app/wasc/properties/_utils/property";
-import {getPropertyType, Property} from "@/app/wasc/_lib/property";
+import {formatPrice, getPropertyMeta} from "@/components/themes/wasc/properties/_utils/property";
+import {getPropertyType, Property} from "@/components/themes/wasc/_lib/property";
 
 export function buildWhatsappUrl(property: Property): string {
     const meta = getPropertyMeta(property);
