@@ -1,4 +1,4 @@
-import {Property, PropertyMetadata} from "@/components/themes/wasc/_lib/property";
+import {Property, PropertyMetadata} from "@/components/themes/deactivated/wasc/_lib/property";
 
 export const FALLBACK_IMAGE = "/images/property-placeholder.jpg"; // ponlo en /public
 

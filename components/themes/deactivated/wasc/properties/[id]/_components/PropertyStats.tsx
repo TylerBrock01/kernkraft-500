@@ -1,5 +1,5 @@
-import { PROPERTY_FEATURES } from "@/components/themes/wasc/_lib/features";
-import { PropertyMetadata } from "@/components/themes/wasc/_lib/property";
+import { PROPERTY_FEATURES } from "@/components/themes/deactivated/wasc/_lib/features";
+import { PropertyMetadata } from "@/components/themes/deactivated/wasc/_lib/property";
 
 export function PropertyStats({ meta }: { meta: PropertyMetadata }) {
     // Filtramos únicamente las características que existen y tienen un valor válido en el objeto meta

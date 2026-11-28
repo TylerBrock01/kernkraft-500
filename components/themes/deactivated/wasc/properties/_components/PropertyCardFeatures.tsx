@@ -1,5 +1,5 @@
 import type { PropertyMetadata } from "../../_lib/property";
-import { PROPERTY_FEATURES } from "@/components/themes/wasc/_lib/features";
+import { PROPERTY_FEATURES } from "@/components/themes/deactivated/wasc/_lib/features";
 
 const FEATURES = PROPERTY_FEATURES;
 

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import {hero} from "@/components/themes/wasc/data/url";
+import {hero} from "@/components/themes/deactivated/wasc/data/url";
 
 export default function WascHeroSection() {
     return (
@@ -48,7 +48,7 @@ export default function WascHeroSection() {
                         <span className="text-gray-800 font-medium text-sm">Zona San Carlos</span>
                     </div>
                     <Link
-                        href="/components/themes/wasc/properties"
+                        href="/components/themes/deactivated/wasctivated/wasc/properties"
                         className="bg-red-500 hover:bg-red-600 text-white font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg shadow-red-500/30 flex items-center justify-center gap-2 active:scale-95 shrink-0"
                     >
                         <span>🔍</span> Ver Catálogo

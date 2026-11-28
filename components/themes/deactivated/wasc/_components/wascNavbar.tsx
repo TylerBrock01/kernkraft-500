@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import {locationWasc, logoWasc} from "@/components/themes/wasc/data/url";
+import {locationWasc, logoWasc} from "@/components/themes/deactivated/wasc/data/url";
 
 const navItems = [
     {

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import {uswasc, whatssapWasc} from "@/components/themes/wasc/data/url";
+import {uswasc, whatssapWasc} from "@/components/themes/deactivated/wasc/data/url";
 
 export default function AboutPage() {
     return (
@@ -113,7 +113,7 @@ export default function AboutPage() {
                     </div>
                     <div className="flex flex-col sm:flex-row gap-4 shrink-0 w-full sm:w-auto">
                         <Link
-                            href="/components/themes/wasc/properties"
+                            href="/components/themes/deactivated/wasctivated/wasc/properties"
                             className="bg-gray-900 hover:bg-gray-800 text-white text-center font-bold px-8 py-4 rounded-2xl transition-all shadow-md"
                         >
                             Ver Catálogo

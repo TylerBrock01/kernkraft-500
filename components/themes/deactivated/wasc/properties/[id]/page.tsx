@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getProduct } from "@/components/themes/wasc/_services/catalog.service";
-import { buildWhatsappUrl } from "@/components/themes/wasc/_lib/whatsapp";
-import { routes } from "@/components/themes/wasc/_lib/routes";
-import PropertyGallery from "@/components/themes/wasc/properties/_components/PropertyGallery";
+import { getProduct } from "@/components/themes/deactivated/wasc/_services/catalog.service";
+import { buildWhatsappUrl } from "@/components/themes/deactivated/wasc/_lib/whatsapp";
+import { routes } from "@/components/themes/deactivated/wasc/_lib/routes";
+import PropertyGallery from "@/components/themes/deactivated/wasc/properties/_components/PropertyGallery";
 import { PropertyHeader } from "./_components/PropertyHeader";
 import { PropertyStats } from "./_components/PropertyStats";
 import { PropertyDescription } from "./_components/PropertyDescription";
 import { PropertyActions } from "./_components/PropertyActions";
-import {getGalleryImages} from "@/components/themes/wasc/_lib/property";
-import {getPropertyMeta} from "@/components/themes/wasc/properties/_utils/property";
+import {getGalleryImages} from "@/components/themes/deactivated/wasc/_lib/property";
+import {getPropertyMeta} from "@/components/themes/deactivated/wasc/properties/_utils/property";
 
 interface Props {
     params: Promise<{ id: string }>;

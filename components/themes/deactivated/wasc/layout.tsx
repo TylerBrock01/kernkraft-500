@@ -1,7 +1,7 @@
-import WascNavbar from "@/components/themes/wasc/_components/wascNavbar";
-import WascFooter from "@/components/themes/wasc/_components/footer";
+import WascNavbar from "@/components/themes/deactivated/wasc/_components/wascNavbar";
+import WascFooter from "@/components/themes/deactivated/wasc/_components/footer";
 import type {Metadata} from "next";
-import {logoWasc0} from "@/components/themes/wasc/data/url";
+import {logoWasc0} from "@/components/themes/deactivated/wasc/data/url";
 
 export const metadata: Metadata = {
     title: "WE ARE SAN CARLOS",
