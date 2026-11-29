@@ -1,8 +1,8 @@
 // /app/hmcs/_components/ProductCard.tsx
-import type { Product } from "@/app/hmcs/_types/catalog";
-import { formatPrice } from "@/app/hmcs/_lib/format";
+import type { Product } from "@/components/themes/deactivated/hmcs/_types/catalog";
+import { formatPrice } from "@/components/themes/deactivated/hmcs/_lib/format";
 import AddToOrderButton from "./AddToOrderButton";
-import {getCategory} from "@/app/hmcs/_lib/product";
+import {getCategory} from "@/components/themes/deactivated/hmcs/_lib/product";
 
 export default function ProductCard({ product }: { product: Product }) {
     return (

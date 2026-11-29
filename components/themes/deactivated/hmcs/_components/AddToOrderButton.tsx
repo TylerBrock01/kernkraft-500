@@ -1,8 +1,8 @@
 "use client";
 
 import { Plus } from "lucide-react";
-import type { Product } from "@/app/hmcs/_types/catalog";
-import { useCart } from "@/app/hmcs/_context/CartContext";
+import type { Product } from "@/components/themes/deactivated/hmcs/_types/catalog";
+import { useCart } from "@/components/themes/deactivated/hmcs/_context/CartContext";
 
 export default function AddToOrderButton({ product }: { product: Product }) {
     const { addToCart } = useCart();

@@ -1,8 +1,8 @@
 // /app/hmcs/_components/FeaturedProducts.tsx
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { Product } from "@/app/hmcs/_types/catalog";
-import { isFeatured } from "@/app/hmcs/_lib/product";
+import type { Product } from "@/components/themes/deactivated/hmcs/_types/catalog";
+import { isFeatured } from "@/components/themes/deactivated/hmcs/_lib/product";
 import ProductCard from "./ProductCard";
 
 const MAX_FEATURED = 3;
@@ -27,7 +27,7 @@ export default function FeaturedProducts({ products }: { products: Product[] }) 
                         Los favoritos
                     </h2>
                     <Link
-                        href="/hmcs/quickcategory"
+                        href="/components/themes/deactivated/hmcs/quickcategory"
                         className="flex items-center gap-1 text-sm font-semibold text-[#2C4A3E] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2C4A3E]"
                     >
                         Ver todo

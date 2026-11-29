@@ -1,7 +1,7 @@
 // /app/hmcs/_components/HmcsFooter.tsx
 import Link from "next/link";
 import { Clock, MapPin, MessageCircle } from "lucide-react";
-import {BUSINESS} from "@/app/hmcs/_lib/Business";
+import {BUSINESS} from "@/components/themes/deactivated/hmcs/_lib/Business";
 
 const LINKS = [
     { href: "/hmcs", label: "Inicio" },

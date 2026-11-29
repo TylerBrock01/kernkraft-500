@@ -9,8 +9,8 @@ import {
     useState,
     type ReactNode,
 } from "react";
-import type { Product } from "@/app/hmcs/_types/catalog";
-import {getCategory} from "@/app/hmcs/_lib/product";
+import type { Product } from "@/components/themes/deactivated/hmcs/_types/catalog";
+import {getCategory} from "@/components/themes/deactivated/hmcs/_lib/product";
 
 export type CartProduct = Pick<Product, "id" | "name" | "price" | "metadata">;
 

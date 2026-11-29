@@ -1,5 +1,5 @@
 // /app/hmcs/_lib/product.ts
-import type { Product } from "@/app/hmcs/_types/catalog";
+import type { Product } from "@/components/themes/deactivated/hmcs/_types/catalog";
 
 export const DEFAULT_CATEGORY = "Otros";
 

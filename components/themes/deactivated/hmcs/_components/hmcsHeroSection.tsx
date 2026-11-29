@@ -1,7 +1,7 @@
 // /hmcs/_components/HmcsHero.tsx
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import {herohcms} from "@/app/hmcs/data/url";
+import {herohcms} from "@/components/themes/deactivated/hmcs/data/url";
 
 interface HmcsHeroProps {
     /** Si el restaurante está abierto en este momento */
@@ -77,7 +77,7 @@ export default function HmcsHero({
                 {/* Acciones */}
                 <div className="flex w-full flex-col gap-4 sm:w-auto sm:flex-row">
                     <Link
-                        href="/hmcs/quickcategory"
+                        href="/components/themes/deactivated/hmcs/quickcategory"
                         className="flex items-center justify-center gap-2 rounded-xl bg-[#D9C5B2] px-8 py-4 text-lg font-semibold text-[#1E1E1E] shadow-lg transition hover:bg-[#c8b29d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white active:scale-95"
                     >
                         Ordenar ahora

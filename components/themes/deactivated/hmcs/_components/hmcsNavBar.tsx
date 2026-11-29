@@ -3,7 +3,7 @@
 
 import Link from "next/link";
 import { Leaf, ShoppingBag } from "lucide-react";
-import {useCart} from "@/app/hmcs/_context/CartContext";
+import {useCart} from "@/components/themes/deactivated/hmcs/_context/CartContext";
 
 export default function HmcsNavBar() {
     const { totalItems, openCart } = useCart();

@@ -1,6 +1,6 @@
 // /app/hmcs/quickcategory/page.tsx
-import { getCatalog } from "@/app/hmcs/_lib/catalog";
-import QuickOrder from "@/app/hmcs/_components/QuickOrder";
+import { getCatalog } from "@/components/themes/deactivated/hmcs/_lib/catalog";
+import QuickOrder from "@/components/themes/deactivated/hmcs/_components/QuickOrder";
 
 export const revalidate = 60;
 

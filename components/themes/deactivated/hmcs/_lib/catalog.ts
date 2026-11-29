@@ -1,7 +1,7 @@
 // /hmcs/_lib/catalog.ts
 import { cache } from "react";
 import { isAxiosError } from "axios";
-import {CatalogResult, Product} from "@/app/hmcs/_types/catalog";
+import {CatalogResult, Product} from "@/components/themes/deactivated/hmcs/_types/catalog";
 import {api} from "@/app/lib/axios/axios";
 
 export const BUSINESS_SLUG = "hmcs"; // ajusta al slug real

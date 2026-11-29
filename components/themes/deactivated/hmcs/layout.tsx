@@ -2,10 +2,10 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
-import { CartProvider } from "@/app/hmcs/_context/CartContext";
-import CartDrawer from "@/app/hmcs/_components/CartDrawer";
-import HmcsNavBar from "@/app/hmcs/_components/hmcsNavBar";
-import HmcsFooter from "@/app/hmcs/_components/footerHmcs";
+import { CartProvider } from "@/components/themes/deactivated/hmcs/_context/CartContext";
+import CartDrawer from "@/components/themes/deactivated/hmcs/_components/CartDrawer";
+import HmcsNavBar from "@/components/themes/deactivated/hmcs/_components/hmcsNavBar";
+import HmcsFooter from "@/components/themes/deactivated/hmcs/_components/footerHmcs";
 
 export const metadata: Metadata = {
     title: {

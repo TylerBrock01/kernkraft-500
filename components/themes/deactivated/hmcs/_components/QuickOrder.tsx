@@ -3,10 +3,10 @@
 
 import { useMemo, useState } from "react";
 import { Search, ShoppingBag } from "lucide-react";
-import type { Product } from "@/app/hmcs/_types/catalog";
-import { PRODUCT_FILTERS, matchesFilter } from "@/app/hmcs/_lib/filters";
+import type { Product } from "@/components/themes/deactivated/hmcs/_types/catalog";
+import { PRODUCT_FILTERS, matchesFilter } from "@/components/themes/deactivated/hmcs/_lib/filters";
 import ProductCard from "./ProductCard";
-import {getCategory} from "@/app/hmcs/_lib/product";
+import {getCategory} from "@/components/themes/deactivated/hmcs/_lib/product";
 
 const ALL = "all";
 

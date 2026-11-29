@@ -3,9 +3,9 @@
 
 import { useEffect } from "react";
 import { ShoppingBag, X, Plus, Minus, Trash2 } from "lucide-react";
-import { useCart } from "@/app/hmcs/_context/CartContext";
-import { formatPrice } from "@/app/hmcs/_lib/format";
-import {buildWhatsAppUrl} from "@/app/hmcs/_lib/whatssap";
+import { useCart } from "@/components/themes/deactivated/hmcs/_context/CartContext";
+import { formatPrice } from "@/components/themes/deactivated/hmcs/_lib/format";
+import {buildWhatsAppUrl} from "@/components/themes/deactivated/hmcs/_lib/whatssap";
 
 export default function CartDrawer() {
     const { cart, isCartOpen, closeCart, increase, decrease, totalPrice, totalItems } = useCart();
