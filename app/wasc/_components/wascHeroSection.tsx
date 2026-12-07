@@ -51,7 +51,7 @@ export default function WascHeroSection() {
                         href="/wasc/properties"
                         className="bg-red-500 hover:bg-red-600 text-white font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg shadow-red-500/30 flex items-center justify-center gap-2 active:scale-95 shrink-0"
                     >
-                        <span>🔍</span> Ver Catálogo
+                        <span>🔍</span> Ver Propiedades
                     </Link>
                 </div>
             </div>
