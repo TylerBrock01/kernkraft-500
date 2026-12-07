@@ -9,4 +9,4 @@ export const logoWasc0='https://res.cloudinary.com/tyler-brock/image/upload/v179
 
 export const hero = 'https://cdn.pixabay.com/photo/2026/10/26/21/05/21-05-34-865_1280.jpg'
 
-export const uswasc ='https://res.cloudinary.com/tyler-brock/image/upload/v1793063190/IMG_8052_olwlfr.jpg'
+export const uswasc ='https://res.cloudinary.com/tyler-brock/image/upload/v1796673075/IMG_8052_1_zlpuh4.jpg'
