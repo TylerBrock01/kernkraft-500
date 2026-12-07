@@ -45,7 +45,7 @@ export function PropertyCard({ property }: { property: Property }) {
                 <PropertyCardFeatures meta={meta} />
 
                 <Link
-                    href={`/components/themes/deactivated/wasc/properties/${property.id}`}
+                    href={`/wasc/properties/${property.id}`}
                     className="mt-auto block w-full text-center bg-gray-900 hover:bg-red-600 text-white font-bold py-3.5 rounded-2xl transition-all shadow-sm shadow-gray-900/10 active:scale-[0.99]"
                 >
                     Ver Detalle
